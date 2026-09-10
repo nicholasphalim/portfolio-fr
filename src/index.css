@@ -3,10 +3,17 @@
 @import "tailwindcss";
 
 :root{
-  --color-bone: #F0EBE0;              //offwhite, primary color
-  --color-bone-dark: #E5D9B6;         //secondary color, slightly dark bone
-  --color-dark: #0D0D0D;              //near black
-  --color-signature: #E85D04;         //signature orange color
-  --color-signal-dark: #C44D00;       //darker orange color
+  --color-bone: #ECEDE2;              /* offwhite, primary color */
+  --color-bone-dark: #E5D9B6;         /* secondary color, slightly dark bone */
+  --color-dark: #0D0D0D;              /* near black */
+  --color-signature: #F87140;         /* signature orange color */
+  --color-signature-dark: #C44D00;       /* darker orange color */
   --font-mono: "Space Mono", "JetBrains Mono", "Fira Code", "Courier New", monospace;
 }
+
+body {
+  background-color: var(--color-bone);
+  color: var(--color-signature);
+}
+
+
