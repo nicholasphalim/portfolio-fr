@@ -1,6 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap');
 
 @import "tailwindcss";
+@import 'lenis/dist/lenis.css';
 
 @keyframes fade-in {
   from {
@@ -11,14 +12,12 @@
   to {
     opacity: 1;
     transform: translateY(0);
-    filter: blur(0);
   }
 }
 
 .fade-in {
-  opacity: 0;
   animation-name: fade-in;
-  animation-duration: 0.4s;
+  animation-duration: 0.8s;
   animation-timing-function: ease-out;
   animation-fill-mode: forwards;
 }
@@ -37,5 +36,6 @@ body {
   background-color: var(--color-bone);
   color: var(--color-signature);
 }
+
 
 
