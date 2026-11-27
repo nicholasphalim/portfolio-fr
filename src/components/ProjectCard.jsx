@@ -6,7 +6,7 @@ export default function ProjectCard({ projectName, projectDesc, githubLink, logo
             <a className="flex gap-5 hover:bg-olive-300 transition-all duration-200 px-4 py-4 rounded-lg group relative" href={githubLink} target="_blank" rel='noopener noreferrer'>
                 <div className="lg:w-2/5 flex flex-col gap-10 text-lg relative">
                     <h4 className="font-extrabold flex items-center gap-3">{projectName} 
-                        <img src={linkIcon1} className="size-3 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform duration-300 group-hover:scale-120"></img>
+                        <img src={linkIcon1} className="size-3 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform duration-300 group-hover:scale-125"></img>
                     </h4>
                     <div className="flex size-7 gap-2 absolute select-none pointer-events-none">
 
