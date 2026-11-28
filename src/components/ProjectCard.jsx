@@ -13,40 +13,37 @@ export default function ProjectCard({ projectName, projectDesc, githubLink, logo
                 onMouseEnter={() => setIsHovered(true)}
                 onMouseLeave={() => setIsHovered(false)}
             >
-                <div className="lg:w-2/5 flex flex-col gap-10 text-lg relative group-hover:scale-105 transition-transform duration-300 ">
+                <div className="lg:w-2/5 flex flex-col gap-10 text-lg relative group-hover:scale-105 transition-transform duration-300 select-none pointer-events-none">
                     <Carousel slides={slides} isHovered={isHovered}></Carousel>
-
-                    <div className="flex size-7 gap-2 absolute select-none pointer-events-none">
+                    
+                    <div className="-z-10">
                         {logo1 && (
-                            <img src={logo1} className="size-full object-contain rounded-md absolute top-10 
-                            group-hover:-translate-x-12
-                            group-hover:-translate-y-8
-                            group-hover:-rotate-25
+                            <img src={logo1} className="absolute object-contain rounded-md size-7 left-[45%] top-8 
+                            group-hover:left-[26%]
+                            group-hover:-translate-y-18
+                            group-hover:-rotate-10
                             group-hover:scale-130
-                            transition-transform
+                            transition-all
                             duration-320">
                         </img>)}
 
                         {logo2 && (
-                        <img src={logo2} className="size-full object-contain rounded-md absolute top-10 left-10 
-                            group-hover:-translate-x-16
+                        <img src={logo2} className="absolute object-contain rounded-md size-7 left-[45%] top-8
                             group-hover:-translate-y-20
-                            group-hover:-rotate-20
                             group-hover:scale-130
-                            transition-transform
+                            transition-all
                             duration-270">
                         </img>)}
 
                         {logo3 && (
-                        <img src={logo3} className="size-full object-contain rounded-md absolute top-10 left-20
-                            group-hover:-translate-x-13
-                            group-hover:-translate-y-19
-                            group-hover:-rotate-10
+                        <img src={logo3} className="absolute object-contain rounded-md size-7 left-[45%] top-8
+                            group-hover:left-[63%]
+                            group-hover:-translate-y-18
+                            group-hover:rotate-10
                             group-hover:scale-130
-                            transition-transform
+                            transition-all
                             duration-200">
-                        </img>)}
-                        
+                        </img>)}                       
                     </div>
                 </div>
                 <div className="lg:w-3/5 ">

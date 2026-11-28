@@ -6,7 +6,7 @@ import {ReactLenis} from 'lenis/react'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <ReactLenis root options={{anchors: true, lerp: 0.08}}>
+    <ReactLenis root options={{anchors: { offset: -88 }, lerp: 0.08}}>
       <App />
     </ReactLenis>
   </StrictMode>,

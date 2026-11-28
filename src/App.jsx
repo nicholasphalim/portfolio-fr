@@ -16,6 +16,9 @@ import fieldPilotHero from './assets/projects/fieldpilot/hero.png'
 import fieldPilotHome from './assets/projects/fieldpilot/home.png'
 import kosmosPemilik from './assets/projects/kosmos/pemilik.png'
 import kosmosPenghuni from './assets/projects/kosmos/penghuni.png'
+import nimonsMenu from './assets/projects/nimonscooked/menu.png'
+import nimonsTutorial from './assets/projects/nimonscooked/howtoplay.png'
+import nimonsPlay from './assets/projects/nimonscooked/play.png'
 
 function App() {
 
@@ -23,10 +26,10 @@ function App() {
     <div className="font-mono flex z-10">
      <header className="lg:w-1/2 pt-22 pb-28 pl-40 pr-40 flex flex-col gap-7 h-screen lg:sticky lg:top-0 ">
         <div className="flex items-center gap-7 ">
-          <div className="fade-in">
-            <img src="/favicon.png" alt="Logo" className="w-20 h-20 rounded-full hover:animate-spin" ></img>
+          <div className="fade-in shrink-0 w-[16vh] aspect-square ">
+            <img src="../public/selfPhoto.jpeg" alt="Self photo" className="rounded-full hover:animate-spin" ></img>
           </div>
-          <h1 className="text-4xl font-extrabold text-[#727368] underline text-shadow-lg fade-in [animation-delay:100ms]">nicholas halim</h1>
+          <h1 className="text-4xl font-bold text-[#727368] underline text-shadow-lg/26 text-shadow-signature fade-in [animation-delay:100ms] leading-snug ">nicholas halim</h1>
         </div>
         <h2 className="text-2xl font-bold fade-in [animation-delay:150ms]">aspiring software engineer</h2>
         <h3 className="text-md fade-in [animation-delay:200ms] -mt-3">itb student with a deep interest in web development & software engineering.</h3>
@@ -65,8 +68,8 @@ function App() {
             githubLink="https://github.com/EdwinSteve/FieldPilot"
             slides={[fieldPilotHero, fieldPilotHome]}
             logo1={reactIcon} 
-            logo2={tailwindIcon}
-            logo3={fastAPIIcon}>
+            logo2={fastAPIIcon}
+            logo3={tailwindIcon}>
           </ProjectCard>
           <ProjectCard 
             projectName="kosmos" 
@@ -96,16 +99,16 @@ function App() {
           <ProjectCard projectName="nimonscooked" 
             projectDesc={<>a java-based <b>'overcooked clone'</b> built with SOLID principles and design patterns, features interactive cooking mechanics and a time-based kitchen simulation.</>}
             githubLink="https://github.com/nicholasphalim/Tubes-OOP-K02-A"
-            slides={[fieldPilotHero, fieldPilotHome]}
-            logo1={javaIcon}>
+            slides={[nimonsMenu, nimonsPlay, nimonsTutorial]}
+            logo2={javaIcon}>
           </ProjectCard>
           <ProjectCard projectName="ganffest 25 web" 
             projectDesc={<>the ganesha film festival website that serves as an <b>information hub and a platform</b> for participants to submit their short films.</>}
             githubLink="https://ganeshafilmfestival.id/"
             slides={[fieldPilotHero, fieldPilotHome]}
             logo1={nextjsIcon}
-            logo2={tailwindIcon}
-            logo3={nodejsIcon}>
+            logo2={nodejsIcon}
+            logo3={tailwindIcon}>
           </ProjectCard>
         </section>
 
