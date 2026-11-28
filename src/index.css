@@ -23,7 +23,7 @@
 }
 
 
-:root{
+@theme{
   --color-bone: #ECEDE2;              /* offwhite, primary color */
   --color-bone-dark: #E5D9B6;         /* secondary color, slightly dark bone */
   --color-dark: #0D0D0D;              /* near black */
