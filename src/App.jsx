@@ -12,6 +12,10 @@ import nodejsIcon from './assets/techstack/nodejs.webp'
 import reactIcon from './assets/techstack/react.webp'
 import Contact from "./components/Contact.jsx"
 import ProjectCard from './components/ProjectCard.jsx'
+import fieldPilotHero from './assets/projects/fieldpilot/hero.png'
+import fieldPilotHome from './assets/projects/fieldpilot/home.png'
+import kosmosPemilik from './assets/projects/kosmos/pemilik.png'
+import kosmosPenghuni from './assets/projects/kosmos/penghuni.png'
 
 function App() {
 
@@ -59,6 +63,7 @@ function App() {
             projectDesc={<>farmers pick a location and <b>meta muse spark agents</b> recommends the best crop from climate, soil, and historical data <br></br><br></br> 
                           then they <b>monitor the field daily, automating simple tasks</b> like watering <br></br> <br></br> harvests go to fieldpilot's own marketplace app, so <b>farmers get their deserved income</b>.</>}
             githubLink="https://github.com/EdwinSteve/FieldPilot"
+            slides={[fieldPilotHero, fieldPilotHome]}
             logo1={reactIcon} 
             logo2={tailwindIcon}
             logo3={fastAPIIcon}>
@@ -66,7 +71,8 @@ function App() {
           <ProjectCard 
             projectName="kosmos" 
             projectDesc={<>an <b>all-in-one platform</b> for managing boarding houses. residents' complaints are <b>categorized and matched</b> with verified technicians. <b>billing handled automatically</b>.</>}
-            githubLink="https://github.com/nicholasphalim/kosmos"
+            githubLink="https://kosmos-lasti.vercel.app"
+            slides={[kosmosPemilik, kosmosPenghuni]}
             logo1={nextjsIcon} 
             logo2={fastAPIIcon}
             logo3={supabaseIcon}>
@@ -75,6 +81,7 @@ function App() {
             projectName="drowzydiary" 
             projectDesc={<>a private, <b>voice-first sleep diary and wind-down companion</b>. with evening logging and morning check-ins, complete with weekly observations.</>}
             githubLink="https://github.com/fahdmz/DrowzyDiary"
+            slides={[fieldPilotHero, fieldPilotHome]}
             logo1={flutterIcon} 
             logo2={fastAPIIcon}
             logo3={supabaseIcon}>
@@ -89,11 +96,13 @@ function App() {
           <ProjectCard projectName="nimonscooked" 
             projectDesc={<>a java-based <b>'overcooked clone'</b> built with SOLID principles and design patterns, features interactive cooking mechanics and a time-based kitchen simulation.</>}
             githubLink="https://github.com/nicholasphalim/Tubes-OOP-K02-A"
+            slides={[fieldPilotHero, fieldPilotHome]}
             logo1={javaIcon}>
           </ProjectCard>
           <ProjectCard projectName="ganffest 25 web" 
             projectDesc={<>the ganesha film festival website that serves as an <b>information hub and a platform</b> for participants to submit their short films.</>}
             githubLink="https://ganeshafilmfestival.id/"
+            slides={[fieldPilotHero, fieldPilotHome]}
             logo1={nextjsIcon}
             logo2={tailwindIcon}
             logo3={nodejsIcon}>
