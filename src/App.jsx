@@ -43,14 +43,14 @@ function App() {
         </div>
         <h2 className="text-2xl font-bold fade-in [animation-delay:150ms]">aspiring software engineer</h2>
         <h3 className="text-md fade-in [animation-delay:200ms] lg:-mt-3 ">itb student with a deep interest in web development & software engineering.</h3>
-        <nav className='hidden my-auto lg:flex flex-col gap-4 cursor-pointer '>
+        <nav className='hidden my-auto lg:flex flex-col gap-4 cursor-pointer fade-in [animation-delay:300ms]'>
           <a href="#about" className='flex items-center gap-4 group w-fit opacity-45 hover:opacity-100 pr-13 active:opacity-100'><hr className="border w-8 group-hover:w-17 transition-normal duration-200"></hr>about</a>
           <a href="#projects" className='flex items-center gap-4 group w-fit opacity-45 hover:opacity-100 pr-5'><hr className="border w-8 group-hover:w-17 transition-normal duration-200"></hr>projects</a>
           <a href="#activities" className='flex items-center gap-4 group w-fit opacity-45 hover:opacity-100 pr-3'><hr className="border w-8 group-hover:w-17 transition-normal duration-200"></hr>activites</a>
         </nav>
 
         <div className=" mt-auto ">
-          <p className="text-[#727368] opacity-75">contact me:</p>
+          <p className="text-[#727368] opacity-75 fade-in [animation-delay:400ms]">contact me:</p>
           <div className="flex items-center gap-5.5 mt-5">
             <Contact link="https://github.com/nicholasphalim" icon={githubIcon} alt="Github" className="fade-in [animation-delay:400ms]"></Contact> 
             <Contact link="https://www.linkedin.com/in/nicholasphalim/" icon={linkedinIcon} alt="LinkedIn" className="fade-in [animation-delay:470ms]"></Contact> 
