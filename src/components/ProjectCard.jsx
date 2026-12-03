@@ -7,16 +7,16 @@ export default function ProjectCard({ projectName, projectDesc, githubLink, logo
     const [isHovered, setIsHovered] = useState(false)
     
     return (
-        <div className="pb-7 pr-10 ">
-            <a className="flex gap-5 hover:bg-olive-300 transition-all duration-200 px-4 py-4 rounded-lg group relative" href={githubLink} 
+        <div className="lg:pb-7 lg:pr-10 ">
+            <a className="flex lg:gap-5 hover:bg-olive-300 transition-all duration-200 lg:px-4 lg:py-4 rounded-lg group relative" href={githubLink} 
                 target="_blank" rel='noopener noreferrer'
                 onMouseEnter={() => setIsHovered(true)}
                 onMouseLeave={() => setIsHovered(false)}
             >
-                <div className="lg:w-2/5 flex flex-col gap-10 text-lg relative group-hover:scale-105 transition-transform duration-300 select-none pointer-events-none">
+                <div className="lg:w-2/5 w-fit flex flex-col gap-10 relative group-hover:scale-105 transition-transform duration-300 select-none pointer-events-none">
                     <Carousel slides={slides} isHovered={isHovered}></Carousel>
                     
-                    <div className="-z-10">
+                    <div className="-z-10 hidden lg:block">
                         {logo1 && (
                             <img src={logo1} className="absolute object-contain rounded-md size-7 left-[45%] top-8 
                             group-hover:left-[26%]
@@ -46,11 +46,11 @@ export default function ProjectCard({ projectName, projectDesc, githubLink, logo
                         </img>)}                       
                     </div>
                 </div>
-                <div className="lg:w-3/5 ">
-                    <h4 className="font-extrabold flex items-center gap-3 text-lg ">{projectName} 
+                <div className="lg:w-3/5">
+                    <h4 className="font-extrabold flex items-center gap-3 text-md lg:text-lg ">{projectName} 
                         <img src={linkIcon1} className="size-3 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform duration-300 group-hover:scale-125"></img>
                     </h4>
-                    <p className="text-sm mt-3 text-dark opacity-60">{projectDesc}</p>
+                    <p className="text-xs lg:text-sm mt-1 lg:mt-3 text-dark opacity-60">{projectDesc}</p>
                 </div>
             </a>
         </div>
