@@ -18,7 +18,7 @@ export default function ProjectCard({ projectName, projectDesc, githubLink, logo
                     
                     <div className="-z-10 hidden lg:block">
                         {logo1 && (
-                            <img src={logo1} className="absolute object-contain rounded-md size-7 left-[45%] top-8 
+                            <img src={logo1} className="absolute object-contain rounded-md size-7 left-[45%] top-8 drop-shadow-lg
                             group-hover:left-[26%]
                             group-hover:-translate-y-18
                             group-hover:-rotate-10
@@ -28,7 +28,7 @@ export default function ProjectCard({ projectName, projectDesc, githubLink, logo
                         </img>)}
 
                         {logo2 && (
-                        <img src={logo2} className="absolute object-contain rounded-md size-7 left-[45%] top-8
+                        <img src={logo2} className="absolute object-contain rounded-md size-7 left-[45%] top-8 drop-shadow-lg
                             group-hover:-translate-y-20
                             group-hover:scale-130
                             transition-all
@@ -36,7 +36,7 @@ export default function ProjectCard({ projectName, projectDesc, githubLink, logo
                         </img>)}
 
                         {logo3 && (
-                        <img src={logo3} className="absolute object-contain rounded-md size-7 left-[45%] top-8
+                        <img src={logo3} className="absolute object-contain rounded-md size-7 left-[45%] top-8 drop-shadow-lg
                             group-hover:left-[63%]
                             group-hover:-translate-y-18
                             group-hover:rotate-10
@@ -47,10 +47,10 @@ export default function ProjectCard({ projectName, projectDesc, githubLink, logo
                     </div>
                 </div>
                 <div className="lg:w-3/5">
-                    <h4 className="font-extrabold flex items-center gap-3 text-md lg:text-lg ">{projectName} 
+                    <h3 className="font-extrabold flex items-center gap-3 text-lg ">{projectName} 
                         <img src={linkIcon1} className="size-3 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform duration-300 group-hover:scale-125"></img>
-                    </h4>
-                    <p className="text-xs lg:text-sm mt-1 lg:mt-3 text-dark opacity-60">{projectDesc}</p>
+                    </h3>
+                    <p className="text-sm mt-1 lg:mt-3 text-dark opacity-60">{projectDesc}</p>
                 </div>
             </a>
         </div>
