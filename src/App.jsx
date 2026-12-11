@@ -70,7 +70,7 @@ function App() {
           <a className="font-bold hidden items-center gap-3 w-fit">view all projects <img src={arrowIcon} className="size-3.5" alt="Arrow icon"></img></a>
         </section>
 
-        <section id="competitions" className="flex flex-col gap-6 lg:gap-3 lg:pb-14 lg:pr-10">
+        <section id="competitions" className="flex flex-col gap-6 lg:pb-14 lg:pr-10">
           <h1 className="lg:hidden text-xl mb-4 underline font-bold">competitions</h1>
           {competitions.map(c => (
             <Competitions key={c.compName} {...c}/>
