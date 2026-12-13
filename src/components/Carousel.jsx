@@ -12,12 +12,20 @@ export default function Carousel({ slides, isHovered }) {
             setCurrentImage(0)
             return
         }
-        const id = setInterval(() => {
-            setCurrentImage(i => (i + 1) % slides.length)   //tiap sekian interval, index + 1 biar ganti ke next slide, 
-                                                            //di modulo length arraynya biar pas abis, balik ke awal
-        }, slideDelay)
+
+        const next = () => setCurrentImage(i => (i + 1) % slides.length)         //tiap sekian interval, index + 1 biar ganti ke next slide, 
+                                                                                //di modulo length arraynya biar pas abis, balik ke awal
+
+        let intervalId
+        const timeoutId = setTimeout(() => {            //wrap the original sliding function pake setTimeout biar dia ada delay sekian waktu setelah conditionnya true
+            if (canHover) next()                        //slide instantly pas hover, hanya berlaku di desktop
+            intervalId = setInterval(next, slideDelay)  //keep sliding dengan delay
+        }, 250)
         
-        return () => clearInterval(id)
+        return () => {
+            clearInterval(intervalId)
+            clearTimeout(timeoutId)
+        }
     }, [isPlaying, slides.length, slideDelay])
 
     return (
